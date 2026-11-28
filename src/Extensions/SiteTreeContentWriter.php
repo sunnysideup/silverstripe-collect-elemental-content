@@ -4,10 +4,11 @@ namespace Sunnysideup\CollectElementalContent\Extensions;
 
 use DNADesign\Elemental\Models\ElementalArea;
 use Page;
-use SilverStripe\CMS\Model\SiteTreeExtension;
+
+use SilverStripe\Core\Extension;
 use SilverStripe\Core\Config\Config;
 
-class SiteTreeContentWriter extends SiteTreeExtension
+class SiteTreeContentWriter extends Extension
 {
     /**
      * @var string[]
@@ -64,11 +65,11 @@ class SiteTreeContentWriter extends SiteTreeExtension
                 }
             }
 
-            $this->owner->Content = $myContent . '. ';
+            $owner->Content = $myContent . '. ';
 
             //for anchor links only!
             foreach ($ids as $id => $title) {
-                $this->owner->Content .= '<br /><a id="e' . $id . '">' . $title . '</a>';
+                $owner->Content .= '<br /><a id="e' . $id . '">' . htmlspecialchars((string) $title) . '</a>';
             }
         }
     }
