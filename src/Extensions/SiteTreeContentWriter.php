@@ -65,11 +65,11 @@ class SiteTreeContentWriter extends Extension
                 }
             }
 
-            $this->owner->Content = $myContent . '. ';
+            $owner->Content = $myContent . '. ';
 
             //for anchor links only!
             foreach ($ids as $id => $title) {
-                $this->owner->Content .= '<br /><a id="e' . $id . '">' . $title . '</a>';
+                $owner->Content .= '<br /><a id="e' . $id . '">' . htmlspecialchars((string) $title) . '</a>';
             }
         }
     }
