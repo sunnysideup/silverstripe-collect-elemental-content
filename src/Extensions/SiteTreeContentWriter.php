@@ -13,7 +13,7 @@ class SiteTreeContentWriter extends Extension
     /**
      * @var string[]
      */
-    private const BASE_UNSEARCHABLE_FIELDS = [
+    private const array BASE_UNSEARCHABLE_FIELDS = [
         'Content',
         'ParentID',
         'Parent',
@@ -35,7 +35,7 @@ class SiteTreeContentWriter extends Extension
     /**
      * @var string[]
      */
-    private const BASE_UNSEARCHABLE_TYPES = [
+    private const array BASE_UNSEARCHABLE_TYPES = [
         'Boolean',
         'Boolean(0)',
         'Boolean(1)',
