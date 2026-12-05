@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/collect-elemental-content/d/monthly)](https://packagist.org/packages/sunnysideup/collect-elemental-content)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/collect-elemental-content/classes.xhtml)
+This module will automatically fill up your Content field with content from the Elementals.
 
 
 ## Requirements
